@@ -18,9 +18,9 @@ void display(string player1, string player2)
     cout << "   |    |    \n";
     cout << "  " << square [4] << "  |  " << square[5] << "  |  " << square[6];
     cout << "\n_____|____|_____\n";
-    cout << "   |   |    \n";
+    cout << "    |     |    \n";
     cout << "  " << square [7] << "  |  " << square[8] << "  |  " << square[9];
-    cout << "\n    |    |   \n\n";
+    cout << "\n     |     |   \n\n";
 }
 
 
